@@ -93,7 +93,7 @@ Git · GitHub · Notion · Discord · IntelliJ IDEA · VS Code · Swagger
 
 ### 👥 Team Projects
 
-### 📱 [After-Buy](https://github.com/After-Buy)
+#### 📱 [After-Buy](https://github.com/After-Buy)
 
 전자기기 구매 이후 제품 정보와 보증기간을 통합적으로 관리하는 서비스
 
@@ -104,11 +104,7 @@ Git · GitHub · Notion · Discord · IntelliJ IDEA · VS Code · Swagger
 ![MSA](https://img.shields.io/badge/MSA-386641?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-- MSA 아키텍처 설계, Device·Admin 서버 API 36개 개발 및 Internal API 구현
-
----
-
-### 🌿 [AURA](https://github.com/gcu-AI-Computer-AURA-project)
+#### 🌿 [AURA](https://github.com/gcu-AI-Computer-AURA-project)
 
 AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권고하는 서비스
 
@@ -120,11 +116,7 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
 
-- Gemini API 연동 및 Decision Engine 개발, UI/UX 개선, AWS 인프라 및 CI/CD 구축
-
----
-
-### 🎨 [Emoji-Diary](https://github.com/junhyeok020630/Emoji-Diary)
+#### 🎨 [Emoji-Diary](https://github.com/junhyeok020630/Emoji-Diary)
 
 일기 내용을 기반으로 감정을 분석하고 AI 그림일기를 생성하는 서비스
 
@@ -134,15 +126,13 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![WebClient](https://img.shields.io/badge/WebClient-6DB33F?style=flat-square)
 
-- 사용자 백엔드 API 31개 개발 및 WebClient 기반 AI 서버 연동
-
 🏆 대학혁신지원사업 P-실무 프로젝트 우수상 (최종 2위)
 
-<br>
+---
 
 ### 👤 Personal Projects
 
-### 🏃 [City-Run](https://github.com/junhyeok020630/Cityrun-project)
+#### 🏃 [City-Run](https://github.com/junhyeok020630/Cityrun-project)
 
 목표 거리에 맞춰 횡단보도를 덜 지나는 러닝 코스를 추천하는 서비스
 
@@ -154,13 +144,11 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![pgRouting](https://img.shields.io/badge/pgRouting-336791?style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-- 공간 데이터 가공 및 경로 탐색 알고리즘 구현, 테스트 경로의 거리 오차율 약 30%에서 10% 이내로 개선
-
-<br>
+---
 
 ### 🏆 Hackathon Projects
 
-### 🔗 [DevLink](https://github.com/AI-Hackerthon-2026)
+#### 🔗 [DevLink](https://github.com/AI-Hackerthon-2026)
 
 학생들이 직접 프로젝트를 등록하고 공유하는 학과 포트폴리오 플랫폼
 
@@ -171,13 +159,9 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square)
 
-- 요구사항 분석 및 DB·API 설계, Custom Rules와 MCP 기반 AI 개발 환경 구성
-
 🏆 컴퓨터공학과 AI 바이브코딩 해커톤 장려상
 
----
-
-### 📞 [SafeCall](https://github.com/COSH-SafeCall)
+#### 📞 [SafeCall](https://github.com/COSH-SafeCall)
 
 불안한 귀갓길과 이동 상황에서 실시간 AI 음성 통화를 제공하는 안전 보조 서비스
 
@@ -189,12 +173,9 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
 
-- 프론트엔드 및 AI 연결 장애 대응 로직 개발, AWS Secrets Manager 기반 보안 인프라 및 CI/CD 구축
-
 [Wanted AI Championship ↗](https://www.wanted.co.kr/ai-builders/services/1342/safecall)
 
 <br>
-
 ## 🎓 Experience & Activities
 
 - **UMC 11th** · Product Engineering Challenger | `2026.09 ~ Present`
