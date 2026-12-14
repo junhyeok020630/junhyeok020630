@@ -197,26 +197,13 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 
 ## 🎓 Experience & Activities
 
-- **UMC 11th** · Product Engineering Challenger
-  - `2026.09 ~ Present`
-
-- **원티드 AI 챔피언십 해커톤** · Frontend & Infrastructure Developer
-  - `2026.09`
-
-- **컴퓨터공학과·인공지능학과 연합 학술제** · Full-Stack Developer & PM
-  - `2026.06 ~ 2026.08`
-
-- **컴퓨터공학과 AI 바이브코딩 해커톤** · Backend Developer & PM
-  - `2026.05`
-
-- **대학혁신지원사업 P-실무 프로젝트** · Backend Developer & PM
-  - `2025.11`
-
-- **Korea IT Academy** · Backend Development Course
-  - `2024.03 ~ 2024.09`
-
-- **Gachon University** · Computer Engineering
-  - `2021.03 ~ Present`
+- **UMC 11th** · Product Engineering Challenger | `2026.09 ~ Present`
+- **원티드 AI 챔피언십 해커톤** · Frontend & Infrastructure Developer | `2026.09`
+- **컴퓨터공학과·인공지능학과 연합 학술제** · Full-Stack Developer & PM | `2026.06 ~ 2026.08`
+- **컴퓨터공학과 AI 바이브코딩 해커톤** · Backend Developer & PM | `2026.05`
+- **대학혁신지원사업 P-실무 프로젝트** · Backend Developer & PM | `2025.11`
+- **Korea IT Academy** · Backend Development Course | `2024.03 ~ 2024.09`
+- **Gachon University** · Computer Engineering | `2021.03 ~ Present`
 
 <br>
 
