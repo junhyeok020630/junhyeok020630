@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:182820,50:386641,100:A7C957&height=220&section=header&text=Junhyeok%20Choi&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer&descSize=18&descAlignY=58" />
-
-### 한계에 부딪혀도 방법을 바꿔 가며 끝까지 도전하는 개발자
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:182820,50:386641,100:A7C957&height=220&section=header&text=Junhyeok%20Choi&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-stack%20Developer&descSize=18&descAlignY=58" />
 
 <br>
 
@@ -18,13 +16,6 @@
 
 안녕하세요! 백엔드 개발자 최준혁입니다.
 
-Spring Boot를 중심으로 백엔드 개발과 서비스 아키텍처를 설계하고 있으며,
-웹·앱 개발부터 인프라 구축 및 배포 자동화까지 서비스 개발 전반을 경험하고 있습니다.
-
-기존 방식으로 해결하기 어려운 문제에 부딪혔을 때,
-새로운 기술을 학습하고 적용하여 해결하는 과정을 좋아합니다.
-
-- 🌱 현재 UMC 11th Product Engineering 파트에서 활동하고 있습니다.
 - 🔧 서비스 설계, 백엔드 개발 및 인프라에 관심이 있습니다.
 - 🤝 설계 과정과 기술적 의사결정을 팀원들과 공유하는 개발을 지향합니다.
 - 🤖 AI 에이전트를 활용한 효율적인 개발 방식에도 관심이 있습니다.
@@ -74,20 +65,6 @@ Gemini API · Google API · Firebase Cloud Messaging · MCP
 Git · GitHub · Notion · Discord · IntelliJ IDEA · VS Code · Swagger
 
 <br>
-
-## 🌐 Portfolio
-
-프로젝트별 핵심 구현 내용과 기술적 문제 해결 과정,
-그리고 개발 경험을 정리한 포트폴리오입니다.
-
-<a href="https://junhyeokchoi-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/View%20My%20Portfolio-386641?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://github.com/junhyeok020630/my-portfolio">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br><br>
 
 ## 🚀 Featured Projects
 
@@ -176,6 +153,7 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 [Wanted AI Championship ↗](https://www.wanted.co.kr/ai-builders/services/1342/safecall)
 
 <br>
+
 ## 🎓 Experience & Activities
 
 - **UMC 11th** · Product Engineering Challenger | `2026.09 ~ Present`
@@ -197,18 +175,6 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 | 2024.09 | 📜 SQLD (SQL 개발자) | 한국데이터산업진흥원 |
 
 <br>
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=junhyeok020630&theme=vue" alt="GitHub Contribution Activity" />
-
-</div>
-
-<br>
-
-<div align="center">
 
 **Thanks for visiting my GitHub!**
 
