@@ -104,14 +104,7 @@ Git · GitHub · Notion · Discord · IntelliJ IDEA · VS Code · Swagger
 ![MSA](https://img.shields.io/badge/MSA-386641?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-**Key Contributions**
-
-- MSA 기반 백엔드 아키텍처 및 서비스 간 통신 구조 설계
-- Device 및 Admin 서버의 REST API 36개 개발
-- Internal API를 활용한 도메인별 데이터 연동
-- Gemini 및 네이버 쇼핑 API 연동
-
-[GitHub Organization ↗](https://github.com/After-Buy)
+- MSA 아키텍처 설계, Device·Admin 서버 API 36개 개발 및 Internal API 구현
 
 ---
 
@@ -127,14 +120,7 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
 
-**Key Contributions**
-
-- AI 분석 결과의 신뢰성을 높이기 위한 Decision Engine 개발
-- Gmail 및 Google Drive 데이터 분석을 위한 Gemini API 연동
-- 프론트엔드 UI/UX 개선 및 백엔드 비즈니스 로직 검토
-- AWS EC2 기반 인프라 구축 및 CI/CD 자동화
-
-[GitHub Organization ↗](https://github.com/gcu-AI-Computer-AURA-project)
+- Gemini API 연동 및 Decision Engine 개발, UI/UX 개선, AWS 인프라 및 CI/CD 구축
 
 ---
 
@@ -148,16 +134,9 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![WebClient](https://img.shields.io/badge/WebClient-6DB33F?style=flat-square)
 
-**Key Contributions**
-
-- Spring Boot 기반 사용자 백엔드 API 31개 개발
-- Spring Data JPA 및 MariaDB 기반 데이터 관리
-- WebClient를 활용한 Python AI 서버 연동
-- 프로젝트 요구사항 정의 및 개발 일정 관리
+- 사용자 백엔드 API 31개 개발 및 WebClient 기반 AI 서버 연동
 
 🏆 대학혁신지원사업 P-실무 프로젝트 우수상 (최종 2위)
-
-[GitHub Repository ↗](https://github.com/junhyeok020630/Emoji-Diary)
 
 <br>
 
@@ -175,15 +154,7 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![pgRouting](https://img.shields.io/badge/pgRouting-336791?style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**Key Contributions**
-
-- OpenStreetMap 기반 서울시 공간 데이터 수집 및 전처리
-- 보행로 230,813건 및 횡단보도 데이터 33,552건 가공
-- PostGIS 및 pgRouting 기반 횡단보도 회피 알고리즘 구현
-- 반환점 후보 선정 방식 개선으로 테스트 경로의 거리 오차율을 약 30%에서 10% 이내로 감소
-- 프론트엔드, 백엔드 및 인프라 전체 개발
-
-[GitHub Repository ↗](https://github.com/junhyeok020630/Cityrun-project)
+- 공간 데이터 가공 및 경로 탐색 알고리즘 구현, 테스트 경로의 거리 오차율 약 30%에서 10% 이내로 개선
 
 <br>
 
@@ -200,16 +171,9 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square)
 
-**Key Contributions**
-
-- 서비스 요구사항 추출 및 핵심 기능 정의
-- 데이터베이스 모델링 및 API 설계
-- 팀 공통 Custom Rules 및 MCP 기반 AI 개발 환경 구성
-- AI 에이전트 활용을 통한 병렬 개발의 일관성 확보
+- 요구사항 분석 및 DB·API 설계, Custom Rules와 MCP 기반 AI 개발 환경 구성
 
 🏆 컴퓨터공학과 AI 바이브코딩 해커톤 장려상
-
-[GitHub Organization ↗](https://github.com/AI-Hackerthon-2026)
 
 ---
 
@@ -225,15 +189,9 @@ AI 기반으로 불필요한 디지털 데이터를 탐지하고 정리를 권�
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
 
-**Key Contributions**
+- 프론트엔드 및 AI 연결 장애 대응 로직 개발, AWS Secrets Manager 기반 보안 인프라 및 CI/CD 구축
 
-- React 및 TypeScript 기반 프론트엔드 개발
-- AI 연결 장애 발생 시 대체 통화 음원으로 전환하는 Fallback 로직 구현
-- AWS Secrets Manager를 활용한 API Key 및 민감 정보 관리
-- Docker 내부 네트워크 및 Nginx 기반 접근 제어
-- HTTPS 인증서 관리 및 GHCR 기반 CI/CD 파이프라인 구축
-
-[GitHub Organization ↗](https://github.com/COSH-SafeCall) · [Wanted AI Championship ↗](https://www.wanted.co.kr/ai-builders/services/1342/safecall)
+[Wanted AI Championship ↗](https://www.wanted.co.kr/ai-builders/services/1342/safecall)
 
 <br>
 
